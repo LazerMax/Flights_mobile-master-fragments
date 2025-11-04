@@ -1,0 +1,26 @@
+[
+    {
+        "merged": "com.example.flights.app-mergeDebugResources-37:/layout/activity_login.xml",
+        "source": "com.example.flights.app-main-40:/layout/activity_login.xml"
+    },
+    {
+        "merged": "com.example.flights.app-mergeDebugResources-37:/layout/activity_main.xml",
+        "source": "com.example.flights.app-main-40:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.example.flights.app-mergeDebugResources-37:/layout/activity_flights.xml",
+        "source": "com.example.flights.app-main-40:/layout/activity_flights.xml"
+    },
+    {
+        "merged": "com.example.flights.app-mergeDebugResources-37:/layout/item_flight.xml",
+        "source": "com.example.flights.app-main-40:/layout/item_flight.xml"
+    },
+    {
+        "merged": "com.example.flights.app-mergeDebugResources-37:/layout/activity_onboarding.xml",
+        "source": "com.example.flights.app-main-40:/layout/activity_onboarding.xml"
+    },
+    {
+        "merged": "com.example.flights.app-mergeDebugResources-37:/layout/activity_sign_up.xml",
+        "source": "com.example.flights.app-main-40:/layout/activity_sign_up.xml"
+    }
+]
